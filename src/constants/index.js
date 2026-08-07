@@ -1,18 +1,18 @@
 export const myProjects = [
   {
     id: 1,
-    title: "E-commerce Platform",
+    title: "HelixSOS Emergency Response Platform",
     description:
-      "Facilitates purchases from international websites like Amazon and eBay, allowing customers to shop from these sites and have products delivered domestically.",
+      "HelixSOS is a smart emergency response platform that provides quick access to ambulance, police, fire brigade, and medical assistance services.",
     subDescription: [
-      "Built a scalable application with ASP.NET Core MVC, integrating global platforms like Amazon for domestic delivery.",
-      "Implemented secure authentication and database management using ASP.NET Core Identity and Entity Framework Core.",
-      "Designed a responsive frontend with Tailwind CSS, enhancing user experience.",
-      "Added payment systems, localization, and product filtering for functionality improvements.",
+      "Developed responsive user interfaces using React.js for a seamless user experience.",
+      "Built secure registration and authentication modules for emergency service providers.",
+      "Integrated REST APIs to manage emergency requests and user data efficiently.",
+      "Collaborated in developing a MERN stack application for real-time emergency service coordination.",
     ],
-    href: "",
+    href: "https://helix-sos.vercel.app/",
     logo: "",
-    image: "/assets/projects/accessories.jpg",
+    image: "/assets/projects/helix.png",
     tags: [
       {
         id: 1,
@@ -38,18 +38,18 @@ export const myProjects = [
   },
   {
     id: 2,
-    title: "Authentication & Authorization System",
+    title: "Sort Visualizer",
     description:
-      "A secure authentication and authorization system using Auth0 for seamless user management.",
+      "Sort Visualizer is an interactive web application that demonstrates how different sorting algorithms work through real-time animations.",
     subDescription: [
-      "Integrated Auth0 for authentication, supporting OAuth, JWT, and multi-factor authentication.",
-      "Implemented role-based access control (RBAC) for fine-grained user permissions.",
-      "Developed a React-based frontend with Tailwind CSS for a sleek user experience.",
-      "Connected to a secure SQLite database for user data storage.",
+      "Visualized sorting algorithms including Bubble Sort, Selection Sort, Insertion Sort, Merge Sort, and Quick Sort.",
+      "Implemented interactive animations to illustrate each step of the sorting process.",
+      "Displayed time and space complexity for each algorithm to enhance learning.",
+      "Built a responsive and intuitive user interface using React.js and modern web technologies.",
     ],
-    href: "",
+    href: "https://sort-visualizer-beta-green.vercel.app/",
     logo: "",
-    image: "/assets/projects/auth-system.jpg",
+    image: "/assets/projects/sort.png",
     tags: [
       {
         id: 1,
@@ -58,73 +58,30 @@ export const myProjects = [
       },
       {
         id: 2,
-        name: "React",
-        path: "/assets/logos/react.svg",
+        name: "TailwindCSS",
+        path: "/assets/logos/tailwindcss.svg",
       },
       {
         id: 3,
-        name: "MongoDB",
-        path: "/assets/logos/MongoDB.svg",
-      },
-      {
-        id: 4,
-        name: "TailwindCSS",
-        path: "/assets/logos/tailwindcss.svg",
+        name: "HTML5",
+        path: "/assets/logos/html5.svg",
       },
     ],
   },
   {
     id: 3,
-    title: "Sort-Visualizer",
+    title: "Eatsy - Food Delivery App",
     description:
-      "An interactive, web-based sorting visualizer that brings algorithms to life by providing dynamic animations for popular sorting techniques such as Bubble Sort, Insertion Sort, Merge Sort, and Quick Sort..",
+      "Eatsy is a modern food delivery platform that enables users to browse restaurants, order meals, and enjoy fast doorstep delivery.",
     subDescription: [
-      "Designed with a clean and responsive interface, this project enables users to:",
-      "Visualize each step of the sorting process through smooth animations.",
-      "Track real-time updates of time and space complexities, helping learners compare algorithm efficiency.",
-      "Adjust input size and speed to observe algorithm performance under different conditions.",
-      "Gain a clear, practical understanding of sorting techniques, making it an ideal educational tool for students, coding enthusiasts, and interview preparation.",
+      "Developed a responsive and intuitive user interface using React.js.",
+      "Implemented restaurant browsing, menu display, and food search functionality.",
+      "Integrated a shopping cart with real-time item and price updates.",
+      "Designed a seamless ordering experience with responsive layouts and modern UI components.",
     ],
-    href: "https://sort-visualizer-beta-green.vercel.app/",
+    href: "https://eatsy-food-delivery-platform.vercel.app/",
     logo: "",
-    image: "/assets/projects/sort.png",
-    tags: [
-      {
-        id: 1,
-        name: "HTML5",
-        path: "/assets/logos/html5.svg",
-      },
-      {
-        id: 2,
-        name: "CSS3",
-        path: "/assets/logos/css3.svg",
-      },
-      {
-        id: 3,
-        name: "Javascript",
-        path: "/assets/logos/javascript.svg",
-      },
-      {
-        id: 4,
-        name: "TailwindCSS",
-        path: "/assets/logos/tailwindcss.svg",
-      },
-    ],
-  },
-  {
-    id: 4,
-    title: "Blog Application",
-    description:
-      "Developed a full-stack blog application using the MERN stack, implementing key features to enhance user experience and content management..",
-    subDescription: [
-      "Implemented user authentication and authorization using JWT and bcrypt for secure login and role-based access.",
-      "Developed full CRUD operations for blog posts with Express.js APIs and MongoDB for data storage.",
-      "Designed a responsive UI with search and pagination using React and Tailwind CSS for a seamless user experience.",
-      "Built a comments and likes feature, enabling real-time user interaction on posts.",
-    ],
-    href: "",
-    logo: "",
-    image: "/assets/projects/game-engine.jpg",
+    image: "/assets/projects/eatsy.png",
     tags: [
       {
         id: 1,
@@ -138,90 +95,85 @@ export const myProjects = [
       },
       {
         id: 3,
-        name: "Javascript",
-        path: "/assets/logos/javascript.svg",
+        name: "MongoDB",
+        path: "/assets/logos/MongoDB.svg",
       },
       {
         id: 4,
-        name: "CSS",
+        name: "TailwindCSS",
         path: "/assets/logos/tailwindcss.svg",
+      },
+      {
+        id: 5,
+        name: "ExpressJS",
+        path: "/assets/logos/Express.svg",
       },
     ],
   },
-  // {
-  //   id: 5,
-  //   title: "WordPress Custom Theme",
-  //   description:
-  //     "A fully customizable WordPress theme optimized for performance and SEO.",
-  //   subDescription: [
-  //     "Developed a responsive WordPress theme using HTML5, CSS3, and JavaScript.",
-  //     "Integrated Tailwind CSS for modern styling and UI enhancements.",
-  //     "Optimized SEO and page speed using Vite.js for fast builds.",
-  //     "Implemented custom widgets and plugin compatibility for extended functionality.",
-  //   ],
-  //   href: "",
-  //   logo: "",
-  //   image: "/assets/projects/wordpress-theme.jpg",
-  //   tags: [
-  //     {
-  //       id: 1,
-  //       name: "WordPress",
-  //       path: "/assets/logos/wordpress.svg",
-  //     },
-  //     {
-  //       id: 2,
-  //       name: "HTML5",
-  //       path: "/assets/logos/html5.svg",
-  //     },
-  //     {
-  //       id: 3,
-  //       name: "CSS3",
-  //       path: "/assets/logos/css3.svg",
-  //     },
-  //     {
-  //       id: 4,
-  //       name: "Vite.js",
-  //       path: "/assets/logos/vitejs.svg",
-  //     },
-  //   ],
-  // },
-  // {
-  //   id: 6,
-  //   title: "Online Learning Platform",
-  //   description:
-  //     "A web application that allows users to enroll in courses, watch video lectures, and take quizzes.",
-  //   subDescription: [
-  //     "Built using Blazor WebAssembly for a seamless SPA experience.",
-  //     "Implemented video streaming with Azure Media Services.",
-  //     "Added a quiz system with dynamic question generation and real-time grading.",
-  //     "Integrated Stripe API for secure payment processing.",
-  //   ],
-  //   href: "",
-  //   logo: "",
-  //   image: "/assets/projects/elearning.jpg",
-  //   tags: [
-  //     {
-  //       id: 1,
-  //       name: "Blazor",
-  //       path: "/assets/logos/blazor.svg",
-  //     },
-  //     {
-  //       id: 2,
-  //       name: "Azure",
-  //       path: "/assets/logos/azure.svg",
-  //     },
-  //     {
-  //       id: 3,
-  //       name: "Stripe",
-  //       path: "/assets/logos/stripe.svg",
-  //     },
-  //     {
-  //       id: 4,
-  //       name: "TailwindCSS",
-  //       path: "/assets/logos/tailwindcss.svg",
-  //     },
-  //   ],
-  // },
+  {
+    id: 4,
+    title: "Loan Status Predictor",
+    description:
+      "Loan Status Predictor is a machine learning application that predicts loan approval eligibility based on applicant details and financial information.",
+    subDescription: [
+      "Built and trained a machine learning model to predict loan approval outcomes.",
+      "Performed data preprocessing, feature engineering, and exploratory data analysis for improved model performance.",
+      "Evaluated model accuracy using standard classification metrics and optimized prediction results.",
+      "Developed an interactive web interface to allow users to input applicant details and receive instant predictions.",
+    ],
+    href: "https://github.com/notsuhani/Loan-Status-Predictor",
+    logo: "",
+    image: "/assets/projects/loan.png",
+    tags: [
+      {
+        id: 1,
+        name: "Python",
+        path: "/assets/logos/python.svg",
+      },
+      {
+        id: 2,
+        name: "Pandas",
+        path: "/assets/logos/pandas.svg",
+      },
+      {
+        id: 3,
+        name: "Numpy",
+        path: "/assets/logos/numpy.svg",
+      },
+      {
+        id: 4,
+        name: "matplotlib",
+        path: "/assets/logos/matplotlib.svg",
+      },
+    ],
+  },
+  {
+    id: 5,
+    title: "RailwayAuth CLI master",
+    description:
+      "RailwayAuth is a command-line interface application for validating admin and user credentials in railway systems.",
+    subDescription: [
+      "Developed a menu-driven CLI application for simulating real-world user data entry in railway systems.",
+      "Implemented authentication and validation logic for admin and user access.",
+      "Utilized C++ and STL for efficient memory management and data handling.",
+      "Integrated Git for version control, managing code changes and collaborating effectively with team members.",
+    ],
+    href: "https://github.com/notsuhani/RailwayAuth-CLI-master",
+    logo: "",
+    image: "/assets/projects/railwayauth.png",
+    tags: [
+      {
+        id: 1,
+        name: "C++",
+        path: "/assets/logos/cpp.svg",
+      },
+      {
+        id: 2,
+        name: "Git",
+        path: "/assets/logos/git.svg",
+      },
+    ],
+  },
 ];
 
 export const mySocials = [
@@ -235,28 +187,22 @@ export const mySocials = [
     href: "https://www.linkedin.com/in/suhani-mishra12/",
     icon: "/assets/socials/linkedIn.svg",
   },
-  // {
-  //   name: "Instagram",
-  //   href: "https://www.instagram.com/ali.sanatidev/reels/",
-  //   icon: "/assets/socials/instagram.svg",
-  // },
 ];
 
 export const experiences = [
   {
-    title: "C++ Intern",
-    job: "Centre for Railway & Information (CRIS)",
-    date: "June 2024 - July 2024",
+    title: "LLM Post Training Intern",
+    job: "EtharaAI",
+    date: "Jan 2026 - May 2026",
     contents: [
-      "➜ Assisted in developing and optimizing modules of an internal railway software used for scheduling and operational data handling.",
-      "➜ Worked on an internal C++-based CLI application called “RailwayAuth – Admin & User Validation System”.",
-      "➜Built a menu-driven interface simulating real-world user data entry in railway systems.",
-      "➜ Gained experience in C++, OOPs, STL, File Handling and memory management",
-      "➜ Utilized Git for version control, managing code changes and collaborating effectively with team members.",
+      "➜ Evaluated AI-generated responses for accuracy, relevance, and factual consistency.",
+      "➜ Annotated and validated datasets to support LLM post-training and fine-tuning.",
+      "➜ Performed quality assurance on model outputs using predefined evaluation guidelines.",
+      "➜ Collaborated with the AI team to improve model performance through continuous feedback.",
     ],
   },
   {
-    title: "SQL Intern",
+      title: "SQL Intern",
     job: "Celebal Technologies",
     date: "June 2025 - Aug 2025",
     contents: [
@@ -264,7 +210,18 @@ export const experiences = [
       "➜ Wrote optimized queries using joins, subqueries, group by, and window functions.",
       "➜ Analyzed and managed datasets from the AdventureWorks2022 database.",
       "➜ Gained hands-on experience in database design, normalization, and query optimization.",
-      "➜ Improved problem-solving and data-handling skills through regular assignments and reviews.",
+    ],
+  },
+  {
+    title: "C++ Intern",
+    job: "Centre for Railway & Information (CRIS)",
+    date: "June 2024 - July 2024",
+    contents: [
+      "➜ Assisted in developing and optimizing modules of an internal railway software used for scheduling and operational data handling.",
+      "➜ Worked on an internal C++-based CLI application called “RailwayAuth – Admin & User Validation System”.",
+      "➜ Built a menu-driven interface simulating real-world user data entry in railway systems.",
+      "➜ Gained experience in C++, OOPs, STL, File Handling and memory management",
+      "➜ Utilized Git for version control, managing code changes and collaborating effectively with team members.",
     ],
   },
   {

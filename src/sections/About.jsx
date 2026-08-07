@@ -15,10 +15,7 @@ const About = () => {
                 <img src="assets/coding-pov.png" className="absolute scale-[1.75] -right-[5rem] -top-[1rem] md:scale-[3] md:left-50 md:inset-y-10 lg:scale-[2.5]" />
                 <div className='z-10'>
                     <p className='headtext'>Hey, I'm Suhani Mishra</p>
-                    <p className='subtext'>Over the past 4 years, I developed my frontend and 
-                        backend dev 
-                        skills to deliver dynamic and responsive software
-                        and web applications.</p>
+                    <p className='subtext'>I build modern web applications and explore AI technologies to create practical, user-focused solutions. Passionate about learning, problem-solving, and developing software that makes an impact.</p>
                     </div> 
                     <div className='absolute inset-x-0 pointer-events-none -bottom-4 h-1/2 sm:h-1/3 bg-gradient-to-t from-indigo'></div>           
                 </div>
